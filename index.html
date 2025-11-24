@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Felipe Araújo | Consultor AGGILY</title>
+    <meta name="description" content="Proteção Veicular AGGILY em Caruaru e Região com Felipe Araújo.">
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;900&display=swap" rel="stylesheet">
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        aggilyOrange: '#FF6A00',
+                        aggilyDark: '#0a0a0a',
+                        aggilyCard: '#1A1A1A',
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                    animation: {
+                        'fade-in': 'fadeIn 0.8s ease-out forwards',
+                        'slide-up': 'slideUp 0.8s ease-out forwards',
+                        'pulse-slow': 'pulse 3s cubic-bezier(0.4, 0, 0.6, 1) infinite',
+                    },
+                    keyframes: {
+                        fadeIn: {
+                            '0%': { opacity: '0' },
+                            '100%': { opacity: '1' },
+                        },
+                        slideUp: {
+                            '0%': { transform: 'translateY(20px)', opacity: '0' },
+                            '100%': { transform: 'translateY(0)', opacity: '1' },
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        body {
+            background-color: #000;
+            background-image: radial-gradient(circle at 50% 0%, #2a1000 0%, #000000 85%);
+            color: white;
+            min-height: 100vh;
+        }
+
+        .glass-btn {
+            background: rgba(255, 255, 255, 0.08);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            transition: all 0.2s ease;
+        }
+
+        .glass-btn:active {
+            transform: scale(0.98);
+        }
+        
+        /* Ajuste fino para a foto de perfil */
+        .profile-glow {
+            box-shadow: 0 0 25px rgba(255, 106, 0, 0.3);
+        }
+
+        /* Scrollbar do modal */
+        .custom-scroll::-webkit-scrollbar { width: 4px; }
+        .custom-scroll::-webkit-scrollbar-track { background: #1a1a1a; }
+        .custom-scroll::-webkit-scrollbar-thumb { background: #FF6A00; border-radius: 4px; }
+    </style>
+</head>
+<body class="flex flex-col items-center justify-center p-4 min-h-screen relative overflow-x-hidden font-sans">
+
+    <!-- Container Central -->
+    <main class="w-full max-w-md mx-auto flex flex-col items-center gap-5 animate-fade-in pb-12 z-10">
+
+        <!-- Cabeçalho com Foto Real -->
+        <div class="text-center w-full mt-8 flex flex-col items-center">
+            <div class="relative inline-block mb-4 group">
+                <!-- Círculo da Foto -->
+                <div class="w-32 h-32 rounded-full p-1 bg-gradient-to-b from-aggilyOrange to-black shadow-2xl profile-glow">
+                    <!-- Foto atualizada -->
+                    <img src="https://i.imgur.com/SP4fFHh.jpeg" 
+                         alt="Felipe Araújo" 
+                         class="w-full h-full rounded-full object-cover border-4 border-[#121212] filter brightness-90 hover:brightness-110 transition duration-500">
+                </div>
+                
+                <!-- Selo de Verificado -->
+                <div class="absolute bottom-0 right-0 bg-white text-aggilyOrange rounded-full w-8 h-8 flex items-center justify-center border-4 border-black shadow-lg z-20">
+                    <i class="fa-solid fa-check text-sm font-bold"></i>
+                </div>
+            </div>
+
+            <h1 class="text-3xl font-black text-white tracking-tight leading-none mb-1">Felipe Araújo</h1>
+            <div class="inline-block bg-aggilyOrange/20 border border-aggilyOrange/30 rounded-full px-3 py-1 mb-3">
+                <p class="text-aggilyOrange font-bold text-[10px] uppercase tracking-widest">Consultor Oficial AGGILY</p>
+            </div>
+            
+            <p class="text-gray-400 text-sm max-w-[280px] mx-auto leading-relaxed font-light">
+                Proteja seu carro, moto ou caminhão sem burocracia.<br>
+                <span class="text-white font-medium">Caruaru - PE e Região.</span>
+            </p>
+        </div>
+
+        <!-- Botões de Ação -->
+        <div class="w-full flex flex-col gap-3 px-2 animate-slide-up" style="animation-delay: 0.1s;">
+            
+            <!-- Botão Principal: WhatsApp (Telefone Correto) -->
+            <!-- ADICIONADO: target="_blank" para forçar abertura do app/nova aba -->
+            <a href="https://wa.me/5581989724143?text=Olá%20Felipe,%20gostaria%20de%20uma%20cotação%20AGGILY%20para%20meu%20veículo." 
+               target="_blank"
+               class="relative group w-full bg-gradient-to-r from-aggilyOrange to-[#C75300] text-white font-bold py-4 px-6 rounded-2xl shadow-lg shadow-orange-900/40 flex items-center justify-between overflow-hidden animate-pulse-slow border border-orange-500/50">
+                
+                <div class="flex items-center gap-4 z-10">
+                    <div class="bg-white/20 w-12 h-12 rounded-xl flex items-center justify-center backdrop-blur-sm">
+                        <i class="fa-brands fa-whatsapp text-2xl"></i>
+                    </div>
+                    <div class="text-left flex flex-col">
+                        <span class="text-xs font-medium text-orange-100 uppercase tracking-wide">Atendimento Rápido</span>
+                        <span class="text-xl font-bold leading-tight">COTAR AGORA</span>
+                    </div>
+                </div>
+                <div class="bg-white/20 rounded-full p-2 z-10">
+                    <i class="fa-solid fa-chevron-right text-xs"></i>
+                </div>
+                
+                <!-- Efeito de Brilho -->
+                <div class="absolute top-0 -inset-full h-full w-1/2 z-0 block transform -skew-x-12 bg-gradient-to-r from-transparent to-white opacity-20 group-hover:animate-shiny"></div>
+            </a>
+
+            <!-- Botão: Assistência 0800 -->
+            <a href="tel:08008002900" 
+               class="glass-btn w-full text-white py-3 px-5 rounded-2xl flex items-center justify-between group border-l-[6px] border-l-red-600">
+                <div class="flex items-center gap-3">
+                    <div class="text-red-500 w-8 flex justify-center text-xl"><i class="fa-solid fa-phone-volume"></i></div>
+                    <div class="text-left">
+                        <span class="block text-[10px] text-gray-400 uppercase font-bold tracking-wider">Emergência 24h</span>
+                        <span class="block font-bold text-lg">0800 800 2900</span>
+                    </div>
+                </div>
+                <div class="text-xs bg-red-500/10 text-red-500 px-3 py-1 rounded-full font-bold border border-red-500/20">SOS</div>
+            </a>
+
+            <!-- Botão: Ver Benefícios -->
+            <button onclick="openModal()" 
+               class="glass-btn w-full text-white py-4 px-5 rounded-2xl flex items-center justify-between group hover:border-aggilyOrange hover:bg-white/5 transition-all">
+                <div class="flex items-center gap-4">
+                    <div class="text-aggilyOrange w-8 flex justify-center text-lg"><i class="fa-solid fa-shield-halved"></i></div>
+                    <span class="font-medium">Ver Lista de Benefícios</span>
+                </div>
+                <i class="fa-solid fa-plus text-xs text-gray-500 group-hover:text-white transition-colors"></i>
+            </button>
+
+            <!-- Botão: Localização -->
+            <a href="https://www.google.com/maps/search/?api=1&query=R.+Manoel+de+Abreu,+214+-+Caiuca,+Caruaru+-+PE" target="_blank"
+               class="glass-btn w-full text-white py-4 px-5 rounded-2xl flex items-center justify-between group">
+                <div class="flex items-center gap-4">
+                    <div class="text-blue-400 w-8 flex justify-center text-lg"><i class="fa-solid fa-location-dot"></i></div>
+                    <div class="text-left overflow-hidden">
+                        <span class="block font-bold text-sm">Escritório Caruaru</span>
+                        <span class="block text-xs text-gray-400 truncate w-full">R. Manoel de Abreu, 214 - Caiucá</span>
+                    </div>
+                </div>
+                <i class="fa-solid fa-arrow-up-right-from-square text-xs text-gray-500"></i>
+            </a>
+            
+        </div>
+
+        <!-- Rodapé -->
+        <footer class="mt-8 text-center border-t border-gray-800/50 pt-6 w-full px-4">
+            <div class="flex items-center justify-center gap-2 mb-2 opacity-80">
+                <span class="w-2 h-2 rounded-full bg-green-500 animate-pulse"></span>
+                <span class="text-xs text-gray-400">Disponível agora no WhatsApp</span>
+            </div>
+            <div class="flex items-center justify-center gap-2 mb-2">
+                <i class="fa-solid fa-check-shield text-aggilyOrange text-xl"></i>
+                <span class="text-xl font-black tracking-tighter text-white">AGGILY</span>
+            </div>
+            <p class="text-[10px] text-gray-600 font-medium">
+                © 2023 Felipe Araújo. Consultor Autorizado.<br>
+                Segurança e tranquilidade para você.
+            </p>
+        </footer>
+
+    </main>
+
+    <!-- MODAL DE BENEFÍCIOS (Igual ao panfleto) -->
+    <div id="benefitsModal" class="fixed inset-0 z-50 hidden">
+        <div class="absolute inset-0 bg-black/95 backdrop-blur-sm transition-opacity" onclick="closeModal()"></div>
+        <div class="absolute bottom-0 md:top-1/2 md:left-1/2 md:transform md:-translate-x-1/2 md:-translate-y-1/2 w-full md:w-[420px] bg-[#121212] rounded-t-3xl md:rounded-3xl shadow-2xl border-t border-aggilyOrange animate-slide-up h-[85vh] md:h-auto flex flex-col">
+            
+            <div class="p-6 border-b border-gray-800 flex justify-between items-center bg-[#181818] rounded-t-3xl">
+                <div>
+                    <h3 class="text-white font-bold text-xl">O que está incluso?</h3>
+                    <p class="text-xs text-aggilyOrange font-medium uppercase tracking-wider">Cobertura Completa</p>
+                </div>
+                <button onclick="closeModal()" class="w-10 h-10 rounded-full bg-gray-800 text-white flex items-center justify-center hover:bg-gray-700 transition">
+                    <i class="fa-solid fa-xmark"></i>
+                </button>
+            </div>
+
+            <div class="p-6 overflow-y-auto custom-scroll flex-1 space-y-4">
+                <!-- Benefícios Principais -->
+                <div class="grid grid-cols-1 gap-3">
+                    <div class="benefit-item flex items-center gap-3 p-3 rounded-xl bg-gray-900/50 border border-gray-800">
+                        <i class="fa-solid fa-car-burst text-aggilyOrange text-lg w-6 text-center"></i>
+                        <span class="text-sm font-semibold text-gray-200">Perda Total / Colisão</span>
+                    </div>
+                    <div class="benefit-item flex items-center gap-3 p-3 rounded-xl bg-gray-900/50 border border-gray-800">
+                        <i class="fa-solid fa-fire-extinguisher text-aggilyOrange text-lg w-6 text-center"></i>
+                        <span class="text-sm font-semibold text-gray-200">Incêndio / Roubo / Furto</span>
+                    </div>
+                    <div class="benefit-item flex items-center gap-3 p-3 rounded-xl bg-gray-900/50 border border-gray-800">
+                        <i class="fa-solid fa-truck-pickup text-aggilyOrange text-lg w-6 text-center"></i>
+                        <span class="text-sm font-semibold text-gray-200">Reboque 24h</span>
+                    </div>
+                    <div class="benefit-item flex items-center gap-3 p-3 rounded-xl bg-gray-900/50 border border-gray-800">
+                        <i class="fa-regular fa-clock text-aggilyOrange text-lg w-6 text-center"></i>
+                        <span class="text-sm font-semibold text-gray-200">Carro Reserva</span>
+                    </div>
+                    <div class="benefit-item flex items-center gap-3 p-3 rounded-xl bg-gray-900/50 border border-gray-800">
+                        <i class="fa-solid fa-users text-aggilyOrange text-lg w-6 text-center"></i>
+                        <span class="text-sm font-semibold text-gray-200">Danos a Terceiros</span>
+                    </div>
+                    <div class="benefit-item flex items-center gap-3 p-3 rounded-xl bg-gray-900/50 border border-gray-800">
+                        <i class="fa-solid fa-bolt text-aggilyOrange text-lg w-6 text-center"></i>
+                        <span class="text-sm font-semibold text-gray-200">Fenômenos Naturais</span>
+                    </div>
+                </div>
+
+                <!-- Detalhes Extras -->
+                <div>
+                    <h4 class="text-xs text-gray-500 font-bold uppercase tracking-widest mb-3 mt-2">Proteção de Vidros</h4>
+                    <div class="grid grid-cols-2 gap-2">
+                        <span class="bg-gray-800 rounded-lg p-2 text-center text-xs text-gray-300">Para-brisas</span>
+                        <span class="bg-gray-800 rounded-lg p-2 text-center text-xs text-gray-300">Faróis</span>
+                        <span class="bg-gray-800 rounded-lg p-2 text-center text-xs text-gray-300">Retrovisores</span>
+                        <span class="bg-gray-800 rounded-lg p-2 text-center text-xs text-gray-300">Lanternas</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="p-6 border-t border-gray-800 bg-[#181818] md:rounded-b-3xl">
+                <!-- ADICIONADO: target="_blank" no botão do modal também -->
+                <a href="https://wa.me/5581989724143?text=Quero%20simular%20essa%20proteção%20para%20meu%20veículo." 
+                   target="_blank"
+                   class="block w-full bg-aggilyOrange hover:bg-orange-600 text-white text-center font-bold py-4 rounded-xl transition shadow-lg shadow-orange-900/20">
+                    <i class="fa-brands fa-whatsapp mr-2"></i> Solicitar Orçamento
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        function openModal() {
+            document.getElementById('benefitsModal').classList.remove('hidden');
+            document.body.style.overflow = 'hidden';
+        }
+
+        function closeModal() {
+            document.getElementById('benefitsModal').classList.add('hidden');
+            document.body.style.overflow = '';
+        }
+
+        document.addEventListener('keydown', function(event) {
+            if (event.key === "Escape") closeModal();
+        });
+    </script>
+</body>
+</html>
